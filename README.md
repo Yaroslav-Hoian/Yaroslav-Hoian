@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/yaroslav-hoian/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yaroslav.hoian@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yaroslav.hoian@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Ukraine%20%C2%B7%20Remote-FFD500?style=for-the-badge" alt="Location" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20work-2EA043?style=for-the-badge" alt="Open to work" />
 </p>
@@ -125,15 +125,6 @@ An app for browsing and choosing home furniture.
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yaroslav-Hoian&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yaroslav-Hoian&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" />
-</div>
-
----
-
 ## 🗣️ Languages
 
 ![Ukrainian](https://img.shields.io/badge/Ukrainian-Native-FFD500?style=flat-square)
@@ -148,6 +139,6 @@ An app for browsing and choosing home furniture.
 I'm open to Junior Full-Stack / Frontend opportunities. Feel free to reach out!
 
 <a href="https://www.linkedin.com/in/yaroslav-hoian/"><img src="https://img.shields.io/badge/LinkedIn-Yaroslav_Hoian-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:yaroslav.hoian@gmail.com"><img src="https://img.shields.io/badge/Email-yaroslav.hoian@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=yaroslav.hoian@gmail.com"><img src="https://img.shields.io/badge/Email-yaroslav.hoian@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
